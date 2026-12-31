@@ -130,7 +130,7 @@ force_desktop: true
   <div style="display: flex; align-items: center;">
     <img src="https://github.com/purduelamm/purduelamm.github.io/blob/master/assets/images/pictures/members/C_PhD_Students/Byoungkwon_Yoon.jpg?raw=true" style="width: 157px; height: 200px; margin-right: 20px; object-fit: cover;"/>
     <div>
-      <div style="margin-bottom: 5px;">Byoungkwon Yoon</div>
+      <div style="margin-bottom: 5px;"><a href="https://bkyoon-research.github.io/"> Byoungkwon Yoon</a></div>
       <div style="margin-bottom: 5px;">PhD Student</div>
       <div>Email: </div>
       <div><a href="mailto:yoon358@purdue.edu">yoon358@purdue.edu</a></div>
@@ -166,6 +166,37 @@ force_desktop: true
       <div><a href="mailto:park1267@purdue.edu">park1267@purdue.edu</a></div>
     </div>
   </div>
+
+  <div style="display: flex; align-items: center;">
+    <img src="https://github.com/purduelamm/purduelamm.github.io/blob/master/assets/images/pictures/members/C_PhD_Students/HanGyeom_Lee.png?raw=true" style="width: 157px; height: 200px; margin-right: 20px; object-fit: cover;"/>
+    <div>
+      <div style="margin-bottom: 5px;">Hangyeom Lee</div>
+      <div style="margin-bottom: 5px;">PhD Student</div>
+      <div>Email: </div>
+      <div><a href="mailto:lee3034@purdue.edu">lee3034@purdue.edu</a></div>
+    </div>
+  </div>
+
+  <div style="display: flex; align-ite: center;">
+    <img src="https://github.com/purduelamm/purduelamm.github.io/blob/master/assets/images/pictures/members/C_PhD_Students/Yonghyun_Lee.png?raw=true" style="width: 157px; height: 200px; margin-right: 20px; object-fit: cover;"/>
+    <div>
+      <div style="margin-bottom: 5px;">Yonghyun Lee</div>
+      <div style="margin-bottom: 5px;">PhD Student</div>
+      <div>Email: </div>
+      <div><a href="mailto:lee3446@purdue.edu">lee3446@purdue.edu</a></div>
+    </div>
+  </div>
+
+  <div style="display: flex; align-ite: center;">
+    <img src="https://github.com/purduelamm/purduelamm.github.io/blob/master/assets/images/pictures/members/C_PhD_Students/HyunBin_Kwon.jpg?raw=true" style="width: 157px; height: 200px; margin-right: 20px; object-fit: cover;"/>
+    <div>
+      <div style="margin-bottom: 5px;"><a href="https://hyunbinkwon.github.io/"> Hyunbin Kwon</a></div>
+      <div style="margin-bottom: 5px;">PhD Student</div>
+      <div>Email: </div>
+      <div><a href="mailto:kwon369@purdue.edu">kwon369@purdue.edu</a></div>
+    </div>
+  </div>
+
     <!-- Add more PhD -YS- -->
 </div>
 
@@ -173,30 +204,10 @@ force_desktop: true
 
 <div style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px;">  
 
-  <div style="display: flex; align-items: center;">
-    <img src="https://github.com/purduelamm/purduelamm.github.io/blob/master/assets/images/pictures/members/D_MS_Students/HanGyeom_Lee.png?raw=true" style="width: 157px; height: 200px; margin-right: 20px; object-fit: cover;"/>
-    <div>
-      <div style="margin-bottom: 5px;">Hangyeom Lee</div>
-      <div style="margin-bottom: 5px;"> Student</div>
-      <div>Email: </div>
-      <div><a href="mailto:lee3034@purdue.edu">lee3034@purdue.edu</a></div>
-    </div>
-  </div>
-
-  <div style="display: flex; align-ite: center;">
-    <img src="https://github.com/purduelamm/purduelamm.github.io/blob/master/assets/images/pictures/members/D_MS_Students/Yonghyun_Lee.png?raw=true" style="width: 157px; height: 200px; margin-right: 20px; object-fit: cover;"/>
-    <div>
-      <div style="margin-bottom: 5px;">Yonghyun Lee</div>
-      <div style="margin-bottom: 5px;"> Student</div>
-      <div>Email: </div>
-      <div><a href="mailto:lee3446@purdue.edu">lee3446@purdue.edu</a></div>
-    </div>
-  </div>
-
   <div style="display: flex; align-ite: center;">
     <img src="https://github.com/purduelamm/purduelamm.github.io/blob/master/assets/images/pictures/members/D_MS_Students/Sungwoo_Bae.jpg?raw=true" style="width: 157px; height: 200px; margin-right: 20px; object-fit: cover;"/>
     <div>
-      <div style="margin-bottom: 5px;">Sungwoo Bae</div>
+      <div style="margin-bottom: 5px;"><a href="https://sbae100.github.io/"> Sungwoo Bae</a></div>
       <div style="margin-bottom: 5px;">MS Student</div>
       <div>Email: </div>
       <div><a href="mailto:bae130@purdue.edu">bae130@purdue.edu</a></div>
